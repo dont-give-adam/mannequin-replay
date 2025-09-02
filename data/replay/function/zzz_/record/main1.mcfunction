@@ -1,0 +1,1 @@
+execute as @a[tag=recording_target] at @s run function replay:zzz_/record/main

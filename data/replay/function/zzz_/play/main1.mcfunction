@@ -1,0 +1,1 @@
+execute as @e[type=mannequin,tag=replay_mannequin] at @s run function replay:zzz_/play/main

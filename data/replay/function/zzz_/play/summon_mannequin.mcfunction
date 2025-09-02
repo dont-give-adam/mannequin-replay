@@ -1,0 +1,1 @@
+$execute in $(dimension) run summon mannequin ~ ~ ~ {profile:{name:"$(name)"},CustomName:"$(name)",Tags:["replay_mannequin"],Invulnerable:1b}
